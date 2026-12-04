@@ -2722,7 +2722,10 @@ var DPP_PATCH = {
         nfe: true,
         abilities: { 0: 'Technician' }
     },
-    Dusclops: { nfe: true },
+    Dusclops: {
+        nfe: true,
+        abilities: { 0: 'Iron Fist' }
+    },
     Electabuzz: {
         nfe: true,
         bs: { hp: 65, at: 83, df: 77, sa: 95, sd: 115, sp: 105 },
@@ -4914,7 +4917,7 @@ var DPP_PATCH = {
         types: ['Normal'],
         bs: { hp: 100, at: 24, df: 100, sa: 24, sd: 100, sp: 90 },
         weightkg: 5.5,
-        abilities: { 0: 'Pest' }
+        abilities: { 0: 'Coward' }
     },
     Megamarill: {
         types: ['Water'],
